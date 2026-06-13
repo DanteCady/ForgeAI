@@ -1,0 +1,18 @@
+---
+description: Enforce ForgeAI 350-line file size limit and component splitting
+alwaysApply: true
+---
+
+# Code Size — ForgeAI
+
+- No source file may exceed **350 lines**.
+- If a file approaches **300 lines**, split it before adding more logic.
+- Prefer small composable components, hooks, and services over monolithic pages.
+- Page files should compose section components; business logic belongs in `lib/services/`.
+- Run a line-count check at the end of every major phase (judge agent owns verification).
+
+## Splitting guidance
+
+- Marketing pages → one component per landing section
+- Onboarding → one component per wizard step
+- Services → separate read, write, and transform helpers when growing

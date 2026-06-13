@@ -1,0 +1,32 @@
+---
+description: ForgeAI product positioning and feature guardrails
+alwaysApply: true
+---
+
+# Product — ForgeAI
+
+ForgeAI is a **proof-of-skill and career roadmap platform** for nontraditional tech workers.
+
+## Core product model
+
+- **Proof profile** is the core asset — public evidence of what you can do.
+- **Roadmap** is the path — personalized stages and tasks toward a target role.
+- **Projects** are the evidence — real-world challenges that feed the proof profile.
+- **AI** provides personalization and feedback — not a generic chatbot.
+
+Core belief: *People should not only say they are qualified. They should be able to prove it.*
+
+## Do NOT build
+
+- A generic resume builder
+- A generic LMS or course platform
+- A generic chatbot
+- A generic LinkedIn clone
+
+## Every feature must support
+
+Roadmap progress, skill proof, project evidence, mentorship, career growth, or personalized path generation.
+
+## Personalization requirement
+
+Onboarding must capture rich context. Roadmaps must use **template + tuning** so different users get visibly different paths. **Cookie-cutter roadmaps are rejected.**

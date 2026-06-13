@@ -1,0 +1,21 @@
+---
+description: Documentation requirements for ForgeAI features and decisions
+alwaysApply: true
+---
+
+# Documentation — ForgeAI
+
+- Every **major feature phase** requires README and/or `docs/` updates.
+- Diagrams live in `/diagrams` as Mermaid markdown — not embedded only in code comments.
+- Docs must explain **why** decisions were made, not just what was built.
+- Keep `docs/mvp.md` accurate for mock vs real implementations.
+- Update `docs/architecture.md` when package boundaries or auth/db strategy changes.
+
+## Required doc touchpoints
+
+| Change | Update |
+|--------|--------|
+| Database schema | `docs/database.md`, `diagrams/database-erd.md` |
+| Auth flow | `docs/architecture.md`, `docs/security.md` |
+| New agent ownership | `docs/agents.md` |
+| Phase completion | `docs/mvp.md`, README phase plan |

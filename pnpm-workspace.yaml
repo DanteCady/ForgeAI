@@ -1,0 +1,4 @@
+# ForgeAI pnpm workspace — apps and shared packages
+packages:
+  - "apps/*"
+  - "packages/*"

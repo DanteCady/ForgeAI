@@ -1,0 +1,12 @@
+{
+  "name": "@forgeai/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ForgeAI Next.js web application (Phase 1B+)",
+  "scripts": {
+    "dev": "echo \"@forgeai/web dev — Next.js configured in Phase 1B\"",
+    "build": "echo \"@forgeai/web build — configured in Phase 1B\"",
+    "lint": "echo \"@forgeai/web lint — configured in Phase 1B\"",
+    "typecheck": "echo \"@forgeai/web typecheck — configured in Phase 1B\""
+  }
+}

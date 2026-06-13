@@ -1,0 +1,28 @@
+---
+description: UI standards using shadcn, Tailwind, and Lucide for ForgeAI
+globs: "**/*.{tsx,css}"
+alwaysApply: false
+---
+
+# UI — ForgeAI
+
+- Use **shadcn/ui** components from `@forgeai/ui`.
+- Use **Tailwind CSS** utility classes; design tokens in shared CSS (forge13-inspired).
+- Use **Lucide** icons consistently.
+- Default to **dark mode**; scaffold light mode tokens for future use.
+- Brand colors: ember `#c45c26`, highlight `#e8a066`, steel `#6b7280`.
+- Fonts: Inter (body), Syne (headings).
+
+## Required UI states
+
+Every data-driven view must handle:
+- Empty state
+- Loading state
+- Error state
+- Completed / in-progress / locked states where applicable
+
+## Layout
+
+- Marketing area: top navigation
+- App area: responsive sidebar (sheet on mobile)
+- Proof profile: premium, share-ready layout

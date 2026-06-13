@@ -1,0 +1,33 @@
+---
+description: Database ownership, Kysely migrations, and seed requirements
+globs: "packages/db/**"
+alwaysApply: false
+---
+
+# Database — ForgeAI
+
+## Table ownership
+
+- **Better Auth** owns auth/identity tables: `user`, `session`, `account`, `verification`.
+- **ForgeAI** owns `user_profile` and all career/product domain tables.
+- Domain tables reference Better Auth `user.id` via `userId` foreign keys.
+
+## Do NOT
+
+- Store ForgeAI career/profile fields on the Better Auth user table unless there is an exceptional documented reason.
+- Use Prisma — stack decision is **Kysely + MySQL**.
+
+## Requirements
+
+- Kysely typed schema in `@forgeai/db`
+- SQL migrations for all domain tables (`kysely-ctl` or equivalent)
+- Better Auth auth tables migrated via `npx auth migrate` (auth agent)
+- **Seed data required** for local development (Phase 9)
+- **No secrets** in migration or seed files
+- Use environment variables for `DATABASE_URL`
+
+## user_profile
+
+Career fields live here: `currentRole`, `targetRole`, `salaryGoal`, `weeklyHours`, `learningStyle`, `currentSkillLevel`, `proofProfileVisibility`.
+
+See `docs/database.md` for full schema.

@@ -1,0 +1,17 @@
+---
+description: Strict TypeScript standards for ForgeAI monorepo
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# TypeScript — ForgeAI
+
+- Use **strict TypeScript** everywhere (`strict: true`, `noUncheckedIndexedAccess`).
+- Avoid `any`; use `unknown` and narrow, or define proper interfaces.
+- Shared types live in the appropriate package:
+  - Domain/DB types → `@forgeai/db`
+  - Auth session types → `@forgeai/auth`
+  - UI prop types → `@forgeai/ui` or co-located with components
+  - App-specific view models → `apps/web/lib/types/`
+- Export types explicitly; do not rely on inferred public APIs for cross-package contracts.
+- Use `OnboardingProfile`, `PersonalizedRoadmap`, and similar named types for personalization flows.

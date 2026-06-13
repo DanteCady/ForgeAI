@@ -1,0 +1,26 @@
+---
+description: Monorepo package boundaries and dependency rules
+alwaysApply: true
+---
+
+# Monorepo — ForgeAI
+
+## Structure
+
+- `apps/web` — Next.js application only
+- `packages/ui` — shadcn/ui, design tokens, shared layout primitives
+- `packages/db` — Kysely client, domain schema, migrations, seed
+- `packages/auth` — Better Auth config and session helpers
+- `packages/config` — shared TS/ESLint configs
+
+## Dependency rules
+
+- Apps may depend on packages; **packages never depend on apps**.
+- **No circular dependencies** between packages.
+- `@forgeai/ui` must not import app-specific logic or routes.
+- `@forgeai/auth` must not own ForgeAI career domain data.
+- `@forgeai/db` references Better Auth `user.id` but does not manage auth tables.
+
+## Workspace names
+
+Use `@forgeai/web`, `@forgeai/ui`, `@forgeai/db`, `@forgeai/auth`, `@forgeai/config`.

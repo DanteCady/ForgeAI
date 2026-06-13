@@ -1,0 +1,12 @@
+{
+  "name": "@forgeai/auth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Better Auth server config and client exports (Phase 1C+)",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "echo \"@forgeai/auth lint — configured in Phase 1C\"",
+    "typecheck": "echo \"@forgeai/auth typecheck — configured in Phase 1C\""
+  }
+}

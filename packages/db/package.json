@@ -1,0 +1,14 @@
+{
+  "name": "@forgeai/db",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kysely client, domain schema, migrations, and seed data (Phase 1C+)",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "migrate": "echo \"@forgeai/db migrate — configured in Phase 1C\"",
+    "seed": "echo \"@forgeai/db seed — configured in Phase 9\"",
+    "lint": "echo \"@forgeai/db lint — configured in Phase 1C\"",
+    "typecheck": "echo \"@forgeai/db typecheck — configured in Phase 1C\""
+  }
+}
