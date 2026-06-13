@@ -77,11 +77,13 @@ forgeAI/
 
 ```bash
 pnpm install
-pnpm db:up           # MySQL via Docker (Phase 1C+)
-cp .env.example .env # then edit BETTER_AUTH_SECRET
-pnpm auth:migrate    # Better Auth tables
-pnpm db:migrate      # ForgeAI domain tables (user_profile)
-pnpm dev             # http://localhost:3000
+pnpm dev             # UI-only — http://localhost:3000
+
+# Optional — database/auth scaffold (Phase 1C, not required for marketing UI)
+pnpm db:up
+cp .env.example .env
+pnpm auth:migrate
+pnpm db:migrate
 ```
 
 | Phase | Setup milestone |
@@ -140,22 +142,16 @@ Phase work → Judge review → (fix if needed) → GitHub agent → next phase
 
 ## Phase plan
 
+**Active track:** UI-first on `feature/phase-2-marketing-ui`. Auth product wiring deferred to Phase 3B.
+
 | Phase | Scope |
 |-------|-------|
-| **1A** | Repo governance, docs, agents, rules, diagrams, monorepo skeleton |
-| **1B** | Next.js, Tailwind, shadcn, shared UI, forge13 theme tokens |
-| **1C** | MySQL Docker, Kysely package, Better Auth package, env examples |
-| **2** | Marketing site |
-| **3** | App shell and auth UI |
-| **4** | Onboarding (rich data capture) |
-| **5** | Personalized roadmap generation (template + tuning) |
-| **6** | Project challenges |
-| **7** | Proof profile |
-| **8** | Mentor area |
-| **9** | Database persistence and seed data |
-| **10** | QA and polish |
-| **11** | Judge review |
-| **12** | GitHub release prep |
+| **1A–1C** | Foundation + auth/DB **scaffold** (complete) |
+| **2** | Marketing site UI — **in progress** |
+| **3** | App shell + **mock session** (no Better Auth wiring) |
+| **4–8** | Onboarding, roadmap, projects, proof profile, mentor |
+| **3B** | Auth integration (login, sessions, route guards) — **deferred** |
+| **9–12** | DB seed, QA, judge, release |
 
 Details: [`docs/mvp.md`](docs/mvp.md)
 
