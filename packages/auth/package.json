@@ -2,11 +2,35 @@
   "name": "@forgeai/auth",
   "version": "0.1.0",
   "private": true,
-  "description": "Better Auth server config and client exports (Phase 1C+)",
-  "main": "./src/index.ts",
-  "types": "./src/index.ts",
+  "description": "Better Auth server config and client exports",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server.ts",
+    "./client": "./src/client.ts",
+    "./session": "./src/session.ts",
+    "./next-handler": "./src/next-handler.ts"
+  },
   "scripts": {
-    "lint": "echo \"@forgeai/auth lint — configured in Phase 1C\"",
-    "typecheck": "echo \"@forgeai/auth typecheck — configured in Phase 1C\""
+    "migrate": "tsx --env-file=../../.env src/migrate.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@forgeai/db": "workspace:*",
+    "better-auth": "^1.6.16",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@forgeai/config": "workspace:*",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "next": "^15.3.3",
+    "react": "^19.2.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5"
+  },
+  "peerDependencies": {
+    "next": "^15.0.0",
+    "react": "^19"
   }
 }

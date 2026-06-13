@@ -4,12 +4,22 @@ Better Auth integration for ForgeAI identity and sessions.
 
 ## Scope
 
-- Email/password and future OAuth
-- Session management and route protection patterns
-- Auth API route handler for Next.js
+- Email/password (OAuth-ready architecture)
+- Session management via `/api/auth/*`
+- Server helpers: `getSession()`, `requireSession()`
 
 ## Out of scope
 
-Career profile fields (`currentRole`, `targetRole`, etc.) live in `user_profile` (`@forgeai/db`), not on the Better Auth user table.
+Career profile fields live in `user_profile` (`@forgeai/db`), **not** on the Better Auth user table.
 
-See [`docs/architecture.md`](../../docs/architecture.md).
+## References
+
+- [Better Auth docs](https://www.better-auth.com/docs)
+- [MySQL adapter](https://www.better-auth.com/docs/adapters/mysql)
+- [Database migrations](https://www.better-auth.com/docs/concepts/database)
+
+## Migrate auth tables
+
+```bash
+pnpm auth:migrate
+```

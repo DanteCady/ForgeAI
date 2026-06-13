@@ -8,6 +8,9 @@
     "build": "pnpm --filter @forgeai/web build",
     "lint": "pnpm -r lint",
     "typecheck": "pnpm -r typecheck",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "auth:migrate": "pnpm --filter @forgeai/auth migrate",
     "db:migrate": "pnpm --filter @forgeai/db migrate",
     "db:seed": "pnpm --filter @forgeai/db seed"
   },

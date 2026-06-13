@@ -11,7 +11,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@forgeai/auth": "workspace:*",
+    "@forgeai/db": "workspace:*",
     "@forgeai/ui": "workspace:*",
+    "better-auth": "^1.6.16",
     "lucide-react": "^0.511.0",
     "next": "^15.3.3",
     "react": "^19.2.0",

@@ -1,6 +1,9 @@
 /**
  * @forgeai/db — Kysely domain data layer.
- * Auth tables are owned by Better Auth; ForgeAI owns user_profile and domain tables.
- * Implementation begins in Phase 1C (client) and Phase 9 (migrations + seed).
+ * Auth tables: Better Auth CLI. Domain tables: Kysely migrations here.
  */
-export {};
+export { getDb } from "./client";
+export { getMysqlPool, closeMysqlPool } from "./pool";
+export { getDatabaseUrl, isDatabaseConfigured } from "./env";
+export type { Database } from "./schema/database";
+export type { UserProfileTable } from "./schema/user-profile";

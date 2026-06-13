@@ -1,0 +1,12 @@
+{
+  "extends": "@forgeai/config/typescript/base",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "migrations/**/*.ts"],
+  "exclude": ["node_modules"]
+}

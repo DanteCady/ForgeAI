@@ -77,7 +77,11 @@ forgeAI/
 
 ```bash
 pnpm install
-pnpm dev          # http://localhost:3000 — available after Phase 1B
+pnpm db:up           # MySQL via Docker (Phase 1C+)
+cp .env.example .env # then edit BETTER_AUTH_SECRET
+pnpm auth:migrate    # Better Auth tables
+pnpm db:migrate      # ForgeAI domain tables (user_profile)
+pnpm dev             # http://localhost:3000
 ```
 
 | Phase | Setup milestone |

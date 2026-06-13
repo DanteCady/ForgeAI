@@ -10,7 +10,7 @@ Ship a YC-ready MVP that proves the ForgeAI model: personalized roadmaps, projec
 |-------|-------|--------|
 | **1A** | Repo governance, docs, agents, rules, diagrams, monorepo skeleton | Complete |
 | **1B** | Next.js, Tailwind, shadcn, shared UI, forge13 theme | Complete |
-| **1C** | MySQL Docker, Kysely, Better Auth, env examples, auth route | Planned |
+| **1C** | MySQL Docker, Kysely, Better Auth, env examples, auth route | Complete |
 | **2** | Marketing site (7 pages) | Planned |
 | **3** | App shell, sidebar, Better Auth login/register UI | Planned |
 | **4** | Rich onboarding wizard | Planned |
@@ -79,7 +79,7 @@ Document mock boundaries in code comments and this file when implementing.
 ### Foundation
 - [ ] Phase 1A: repo, docs, agents, rules, diagrams
 - [ ] Phase 1B: Next.js runs locally
-- [ ] Phase 1C: MySQL + Better Auth + Kysely client
+- [ ] Phase 1C: MySQL + Better Auth + Kysely client — **Complete**
 
 ### Product
 - [ ] Marketing site navigable (7 pages)
