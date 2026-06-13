@@ -71,25 +71,21 @@ forgeAI/
 
 ---
 
-## Planned local setup
+## Local setup
 
-Phase 1A provides the repository skeleton only. Full setup arrives in later phases:
+**Requires Node 20+** (`.node-version` at repo root). Tailwind v4 native bindings need a current Node LTS.
+
+```bash
+pnpm install
+pnpm dev          # http://localhost:3000 — available after Phase 1B
+```
 
 | Phase | Setup milestone |
 |-------|-----------------|
-| **1A** (current) | Repo structure, docs, agents, rules |
-| **1B** | Next.js, Tailwind, shadcn, theme tokens |
+| **1A** | Repo structure, docs, agents, rules |
+| **1B** | Next.js + `@forgeai/ui` + forge13 theme — **pnpm dev works** |
 | **1C** | MySQL Docker, Kysely, Better Auth, env examples |
 | **2+** | Marketing site, app features |
-
-```bash
-# Future (Phase 1B+)
-pnpm install
-docker compose up -d        # Phase 1C — MySQL
-pnpm db:migrate             # Phase 1C/9 — auth + domain migrations
-pnpm db:seed                # Phase 9 — demo data
-pnpm dev                    # Phase 1B — Next.js dev server
-```
 
 ---
 

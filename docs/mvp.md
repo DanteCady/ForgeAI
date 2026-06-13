@@ -9,7 +9,7 @@ Ship a YC-ready MVP that proves the ForgeAI model: personalized roadmaps, projec
 | Phase | Scope | Status |
 |-------|-------|--------|
 | **1A** | Repo governance, docs, agents, rules, diagrams, monorepo skeleton | Complete |
-| **1B** | Next.js, Tailwind, shadcn, shared UI, forge13 theme | Planned |
+| **1B** | Next.js, Tailwind, shadcn, shared UI, forge13 theme | Complete |
 | **1C** | MySQL Docker, Kysely, Better Auth, env examples, auth route | Planned |
 | **2** | Marketing site (7 pages) | Planned |
 | **3** | App shell, sidebar, Better Auth login/register UI | Planned |

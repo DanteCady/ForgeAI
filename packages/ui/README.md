@@ -1,7 +1,17 @@
 # @forgeai/ui
 
-Shared UI package for ForgeAI.
+Shared UI package for ForgeAI — shadcn/ui primitives and forge13-inspired design tokens.
 
-**Phase 1A:** Package skeleton only.
+## Exports
 
-**Phase 1B:** shadcn/ui, Tailwind CSS v4, forge13-inspired design tokens, and reusable layout primitives.
+- `@forgeai/ui` — Button, Card, `cn()` utility
+- `@forgeai/ui/styles/globals.css` — Tailwind v4 theme (ember `#c45c26`, dark default)
+
+## Adding components
+
+```bash
+cd packages/ui
+pnpm dlx shadcn@latest add badge
+```
+
+Uses `components.json` with `base-nova` style.

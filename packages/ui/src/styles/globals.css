@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-syne);
+  --font-mono: ui-monospace, monospace;
+  --color-steel: var(--steel);
+  --color-ember: var(--ember);
+  --color-ember-foreground: var(--ember-foreground);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Dark default — forge13-inspired ForgeAI brand */
+:root,
+.dark {
+  --background: #0a0a0a;
+  --foreground: #f5f5f5;
+  --card: #141414;
+  --card-foreground: #f5f5f5;
+  --popover: #141414;
+  --popover-foreground: #f5f5f5;
+  --primary: #c45c26;
+  --primary-foreground: #fafafa;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #f5f5f5;
+  --muted: #1a1a1a;
+  --muted-foreground: #a3a3a3;
+  --accent: #1f1f1f;
+  --accent-foreground: #f5f5f5;
+  --destructive: #dc2626;
+  --border: rgba(107, 114, 128, 0.3);
+  --input: rgba(107, 114, 128, 0.25);
+  --ring: #c45c26;
+  --steel: #6b7280;
+  --ember: #c45c26;
+  --ember-foreground: #fafafa;
+  --radius: 0.5rem;
+  --chart-1: #c45c26;
+  --chart-2: #6b7280;
+  --chart-3: #a3a3a3;
+  --chart-4: #1f1f1f;
+  --chart-5: #141414;
+  --sidebar: #141414;
+  --sidebar-foreground: #f5f5f5;
+  --sidebar-primary: #c45c26;
+  --sidebar-primary-foreground: #fafafa;
+  --sidebar-accent: #1a1a1a;
+  --sidebar-accent-foreground: #f5f5f5;
+  --sidebar-border: rgba(107, 114, 128, 0.3);
+  --sidebar-ring: #c45c26;
+}
+
+/* Light mode scaffold — same ember brand on light surfaces */
+.light {
+  --background: #fafafa;
+  --foreground: #0a0a0a;
+  --card: #ffffff;
+  --card-foreground: #0a0a0a;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
+  --primary: #c45c26;
+  --primary-foreground: #fafafa;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --accent: #f4f4f5;
+  --accent-foreground: #18181b;
+  --border: rgba(107, 114, 128, 0.25);
+  --input: rgba(107, 114, 128, 0.15);
+  --steel: #6b7280;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply scroll-smooth font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading), var(--font-sans), sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .section-padding {
+    @apply px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24;
+  }
+  .container-narrow {
+    @apply mx-auto max-w-6xl;
+  }
+  .ember-accent {
+    @apply h-0.5 w-12 bg-ember;
+  }
+  .forge-border {
+    @apply border border-steel/30;
+  }
+  .bg-forge-grid {
+    background-image:
+      linear-gradient(rgba(107, 114, 128, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(107, 114, 128, 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .bg-steel-noise {
+    background-image: radial-gradient(
+      circle at 20% 50%,
+      rgba(107, 114, 128, 0.08) 0%,
+      transparent 50%
+    );
+  }
+
+  /* App shell — elevated contrast for /app routes (Phase 3+) */
+  .portal-app {
+    --foreground: #fafafa;
+    --card: #1e1e1e;
+    --card-foreground: #fafafa;
+    --muted-foreground: #d1d5db;
+    --secondary: #2a2a2a;
+    --steel: #a1a1aa;
+    --border: rgba(161, 161, 170, 0.45);
+    background-color: #141414;
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+  }
+}

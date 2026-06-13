@@ -1,0 +1,4 @@
+@import "@forgeai/ui/styles/globals.css";
+
+/* Scan shared UI package so Tailwind picks up component classes */
+@source "../../../packages/ui/src";

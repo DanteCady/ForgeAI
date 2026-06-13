@@ -2,11 +2,30 @@
   "name": "@forgeai/web",
   "version": "0.1.0",
   "private": true,
-  "description": "ForgeAI Next.js web application (Phase 1B+)",
+  "description": "ForgeAI Next.js web application",
   "scripts": {
-    "dev": "echo \"@forgeai/web dev — Next.js configured in Phase 1B\"",
-    "build": "echo \"@forgeai/web build — configured in Phase 1B\"",
-    "lint": "echo \"@forgeai/web lint — configured in Phase 1B\"",
-    "typecheck": "echo \"@forgeai/web typecheck — configured in Phase 1B\""
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@forgeai/ui": "workspace:*",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@forgeai/config": "workspace:*",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^15.3.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
